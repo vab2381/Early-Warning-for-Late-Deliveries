@@ -1,6 +1,6 @@
-# Delivery Delay Risk Prediction
+# Early Warning for Late Deliveries
 
-[Русская версия](README_RU.md)
+[Русская версия](README_RU.md) · [**Open the notebook**](delivery_delay_risk_prediction_EN.ipynb)
 
 ## Business objective
 
@@ -17,6 +17,10 @@ The selected **CatBoost** model uses 12 geographic and 8 behavioral clusters as 
 | CatBoost with initial segmentation | Validation | 0.7651 |
 | CatBoost after cluster-count selection | Validation | **0.7756** |
 | Selected model | Test | **0.7637** |
+
+The notebooks include original saved results. Selected outputs that expose individual records or private environment details are omitted.
+
+![Confusion matrix for late-delivery classification](results.png)
 
 ## Data and evaluation design
 
@@ -37,5 +41,3 @@ The recorded decision threshold yields **8,053 missed delays** and **2,294 false
 ## Project materials
 
 - [Analysis notebook](delivery_delay_risk_prediction_EN.ipynb)
-
-Public notebooks contain the calculation code. Summary results are reported above. Saved outputs and attachments are omitted from these copies.
