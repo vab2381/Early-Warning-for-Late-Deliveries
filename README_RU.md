@@ -1,6 +1,6 @@
 # Раннее выявление риска задержки доставок
 
-[English version](README.md) · [**Открыть тетрадку**](delivery_delay_risk_prediction_RU.ipynb)
+[English version](README.md) · [**Открыть полный анализ**](delivery_delay_risk_prediction_RU.ipynb)
 
 ## Исходная задача
 

@@ -1,6 +1,6 @@
 # Early Warning for Late Deliveries
 
-[Русская версия](README_RU.md) · [**Open the notebook**](delivery_delay_risk_prediction_EN.ipynb)
+[Русская версия](README_RU.md) · [**Full analysis in Russian**](delivery_delay_risk_prediction_RU.ipynb)
 
 ## Business objective
 
