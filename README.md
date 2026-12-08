@@ -40,4 +40,4 @@ The recorded decision threshold yields **8,053 missed delays** and **2,294 false
 
 ## Project materials
 
-- [Analysis notebook](delivery_delay_risk_prediction_EN.ipynb)
+- [English notebook overview](delivery_delay_risk_prediction_EN.ipynb)
